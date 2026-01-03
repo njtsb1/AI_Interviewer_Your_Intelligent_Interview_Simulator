@@ -1,0 +1,237 @@
+# Chatting with AI
+
+Hello! I will ask questions about the job opening you are structuring. To start: what is the job title and the main purpose of this role?
+
+**Junior Dev HTML5, CSS3 and JavaScript**  
+
+Great, understood! Now let’s move to the next stage of the structured interview: what is the expected seniority for this role and why?
+
+**Junior**  
+
+Perfect, so the position is at Junior level. Let’s move forward: which technologies, frameworks and practices do you consider essential for this role?
+
+**HTML5, CSS3 and JavaScript**  
+
+Perfect, so the essential stack is composed of HTML5, CSS3 and JavaScript. Now let’s move to the last point of the structured interview: which behaviors or attitudes do you consider most valued in this role?
+
+**Learn quickly and work in a team**  
+
+Excellent, so the most valued soft skills are the ability to learn quickly and to work in a team.
+
+With this, we have covered all four points of the structured interview (Title, Seniority, Stack and Soft Skills). Do you want me to generate the analytical summary of the position based on your answers?
+
+**Yes**  
+
+Here is the analytical summary of the position based on your answers:
+
+---
+
+## Analytical Summary of the Position
+
+**Title and Purpose**  
+
+Title: Junior Dev (HTML5, CSS3 and JavaScript)  
+Purpose: Work in front-end development, building functional and responsive interfaces, focusing on continuous learning and supporting team demands.
+
+**Seniority**  
+
+Level: Junior  
+Justification: The position is aimed at professionals at the beginning of their career, focusing on gaining practical experience and evolving technically within the team.
+
+**Technological Stack**  
+
+Essential:  
+
+- HTML5  
+- CSS3  
+- JavaScript  
+
+Expected practices: Semantic structuring, responsive styling and dynamic manipulation of elements to ensure good user experience.
+
+**Soft Skills**  
+
+- Learn quickly: Ability to absorb new concepts and technologies with agility.  
+- Teamwork: Active collaboration, clear communication and willingness to contribute to collective projects.
+
+This profile shows a position focused on training and professional growth, where the candidate will have the opportunity to apply solid front-end fundamentals and develop interpersonal skills essential for collaborative environments.
+
+---
+
+**I need you to interview me for the position**  
+
+Perfect, let’s simulate the interview for the Junior Dev (HTML5, CSS3 and JavaScript) position. I will conduct it as a technical interviewer would, with one question at a time, and you answer as the candidate.
+
+**First question:**  
+
+Could you tell me a little about your practical experience with HTML5, CSS3 and JavaScript?
+
+**Answer:**  
+
+I didn’t create from scratch, but I continued a website project in the education sector of the region where I live. I performed image insertion and pixelization, video rendering and text structuring on web pages.
+
+**Feedback:**  
+
+Very good. Your answer shows that you already had direct contact with maintenance and evolution of existing projects, as well as dealing with media and content structuring — important points for a front-end developer.
+
+**Next question:**  
+
+When you encounter a technical problem in HTML, CSS or JavaScript that you don’t know how to solve immediately, what is your approach to learn and overcome this challenge?
+
+**Answer:**  
+
+I search in reliable sources on the internet, such as free online courses, bootcamps, teachers with YouTube channels or advanced-level technology colleagues.
+
+**Feedback:**  
+
+Great approach. This shows initiative and the ability to seek solutions autonomously, as well as making good use of available resources to evolve.
+
+**Next question:**  
+
+Could you share an example of a situation where you had to work in a team on a technology project? What was your contribution and what did you learn from this experience?
+
+**Answer:**  
+
+Yes, in another company where I worked, we were in three sectors: Central Core (CC), Data Processing Core (DPC) and Educational Technology Core (ETC) — I worked in the last sector. We faced many problems with user registration. They contacted us complaining that they couldn’t access the platform. We checked and found a Database error, since users had been properly registered in the CC, but the allocation in the DPC was missing. As we had restricted access to the DB system, we couldn’t execute a SQL Query and solve the problem. We needed to contact the DPC and CC to make the necessary corrections.
+
+**Feedback:**  
+
+Excellent account. Your answer clearly shows how you worked in a collaborative environment, dealing with technical restrictions and depending on communication between sectors to solve problems. This highlights your ability to work in a team and stay focused on the solution, even in the face of limitations.
+
+**Last question:**  
+
+How do you see yourself evolving in your Junior Dev career in the coming years? What are your learning or professional growth goals?
+
+**Answer:**  
+
+- Create responsive and accessible web interfaces  
+- Implement reusable components in modern frameworks  
+- Integrate APIs in the front-end to consume data  
+- Ensure performance and optimization of pages  
+- Collaborate with designers and back-end developers  
+
+**Feedback:**  
+
+Excellent. Your answer shows clarity of objectives and focus on technical and collaborative evolution, exactly what is expected from someone who wants to grow in the development career.
+
+---
+
+### Analytical Interview Summary – Candidate
+
+**Technical Experience**  
+
+- Already worked on continuation of existing projects in the education area.  
+- Worked with image insertion and pixelization, video rendering and text structuring on web pages.  
+- Shows practical familiarity with HTML5, CSS3 and JavaScript in real scenarios.
+
+**Learning and Problem Solving**  
+
+- Seeks solutions in reliable sources: online courses, bootcamps, technical YouTube channels and more experienced colleagues.  
+- Demonstrates initiative and autonomy to overcome technical challenges.
+
+**Teamwork**  
+
+- Experience in collaboration between different cores (CC, DPC, ETC).  
+- Acted in situations of dependency between sectors, maintaining clear communication and focus on problem resolution.  
+- Shows maturity in dealing with technical restrictions and need for cooperation.
+
+**Career Goals**  
+
+- Create responsive and accessible interfaces  
+- Implement reusable components in modern frameworks  
+- Integrate APIs in the front-end to consume data  
+- Ensure performance and optimization of pages  
+- Collaborate with designers and back-end developers  
+
+**Final Analysis**  
+
+Shows profile of Junior Dev with initial practical experience, strong willingness to learn and clear vision of professional evolution. Focus on collaboration and quick learning makes the candidate aligned with expectations of an entry-level position, with potential for solid growth in front-end projects.
+
+---
+
+### Recruiter Feedback – Junior Dev Position (HTML5, CSS3 and JavaScript)
+
+**Strengths**  
+
+- Relevant practical experience  
+- Learning ability  
+- Teamwork  
+- Clarity of objectives  
+
+**Development Areas**  
+
+- Creating from scratch  
+- Modern frameworks  
+- Database and integration  
+- Performance and best practices  
+
+**Conclusion**  
+
+Profile aligned with expectations for Junior Dev. With more exposure to complete projects and modern frameworks, has great growth potential.
+
+---
+
+### Behavioral Feedback – HR
+
+**Strengths**  
+
+- Clear communication  
+- Collaborative attitude  
+- Proactive posture  
+- Future vision  
+
+**Development Areas**  
+
+- Synthesis in answers  
+- Confidence in own projects  
+- Internal networking  
+
+**Conclusion**  
+
+Collaborative, communicative profile with strong willingness to learn. With more practice in objectivity and confidence in own projects, tends to stand out not only technically, but also as a professional who adds value to the work environment.
+
+---
+
+### Final Opinion – Complete Evaluation
+
+**Technical Evaluation**  
+
+- Practical experience in maintenance and evolution of web projects  
+- Initiative to solve problems  
+- Experience in technical collaborative work  
+- Clarity in career objectives  
+- Development areas: projects from scratch, modern frameworks, databases  
+
+**Behavioral Evaluation**  
+
+- Clear communication  
+- Mature collaboration  
+- Proactivity  
+- Future vision  
+- Development areas: objectivity and self-confidence  
+
+**General Conclusion**  
+
+Shows solid profile for Junior Dev in HTML5, CSS3 and JavaScript. Differential lies in willingness to learn quickly, clarity of objectives and collaborative posture. Needs to consolidate experience in projects from scratch and modern frameworks, but demonstrates great potential for technical and behavioral growth.  
+Recommendation: Candidate suitable to advance in Junior-level selection processes.
+
+---
+
+### Final Opinion – Technology Manager
+
+**Positive Points**  
+
+- Solid base in HTML5, CSS3 and JavaScript  
+- Ability to learn quickly  
+- Good communication and collaboration  
+- Clarity of professional objectives  
+
+**Points to Develop**  
+
+- Projects from scratch  
+- Modern frameworks  
+- Integration with back-end  
+- Performance and accessibility  
+
+**Decision**  
+
+Candidate suitable for immediate hiring
